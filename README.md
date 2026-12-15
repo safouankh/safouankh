@@ -1,158 +1,69 @@
 <div align="center">
 
-<img src="https://www.gitskins.com/api/readme-reference/hero?username=safouankh&theme=neon&role=Product-minded%20developer&location=Building%20from%20the%20open%20web&v=readme-reference-2" width="100%" alt="sael-kha profile banner" />
+# sael-kha
 
-<br/>
+**Product-minded developer · 1337 MED student**
 
-<a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=Orbitron&weight=600&size=26&pause=900&color=7DF9FF&center=true&vCenter=true&width=900&height=66&lines=Product-minded%20developer;1337%20MED%20student;Building%20with%20C%2B%2B%20%C2%B7%20C%20%C2%B7%20Makefile;Always%20coding%20%C2%B7%20learning%20%C2%B7%20shipping%20%F0%9F%9A%80" alt="" /></a>
+Building from the open web with C, C++, Makefile, Shell, and Docker.
 
-<br/>
-
-<a href="https://profile.intra.42.fr/users/sael-kha"><img src="https://img.shields.io/badge/Portfolio-7B5CFF?style=for-the-badge&amp;labelColor=0d1117" alt="Portfolio" /></a>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Profile_views-7B5CFF?style=for-the-badge&amp;labelColor=0d1117" alt="Profile views" /> <img src="https://img.shields.io/badge/5_followers-00FFA3?style=for-the-badge&amp;labelColor=0d1117" alt="5 followers" />
+[![GitHub followers](https://img.shields.io/github/followers/safouankh?style=for-the-badge&logo=github&label=Followers&color=7B5CFF&labelColor=0d1117)](https://github.com/safouankh?tab=followers)
+[![42 profile](https://img.shields.io/badge/42_Profile-7B5CFF?style=for-the-badge&labelColor=0d1117)](https://profile.intra.42.fr/users/sael-kha)
 
 </div>
 
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=safouankh&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+## About
 
-## ⚡ whoami
+- Studying computer science at 1337 MED.
+- Working primarily with C and C++ through systems and networking projects.
+- Interested in building useful products and learning from ambitious software challenges.
+- Open to meaningful collaborations.
 
-```typescript
-const safouankh: Developer = {
-  name:      "sael-kha",
-  role:      "Product-minded developer",
-  location:  "Building from the open web",
-  currently: "building in public",
-  stack:     ["C++", "C", "Makefile", "Shell", "Dockerfile"],
-  mantra:    "Make useful things, then make them delightful 🚀",
-};
-```
-
-> 1337 MED student
-> 
-> **Collaborations welcome when they are meaningful 🤝**
-
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=safouankh&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
-
-## ⚔️ Tech Arsenal
+## Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=cpp%2Cc%2Cbash%2Cdocker&perline=8&theme=dark" alt="Tech stack" />
-
-<br/><br/>
-
-**🧠 AI / ML &nbsp;·&nbsp; ⚙️ Automation**
-
-<img src="https://img.shields.io/badge/C%2B%2B-f34b7d?style=for-the-badge&amp;labelColor=0d1117" alt="C++" /> <img src="https://img.shields.io/badge/C-555555?style=for-the-badge&amp;labelColor=0d1117" alt="C" /> <img src="https://img.shields.io/badge/Makefile-427819?style=for-the-badge&amp;labelColor=0d1117" alt="Makefile" /> <img src="https://img.shields.io/badge/Shell-89e051?style=for-the-badge&amp;labelColor=0d1117" alt="Shell" /> <img src="https://img.shields.io/badge/Dockerfile-384d54?style=for-the-badge&amp;labelColor=0d1117" alt="Dockerfile" />
+![C](https://img.shields.io/badge/C-555555?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-f34b7d?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Makefile](https://img.shields.io/badge/Makefile-427819?style=for-the-badge&logo=cmake&logoColor=white)
+![Shell](https://img.shields.io/badge/Shell-89e051?style=for-the-badge&logo=gnu-bash&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-384d54?style=for-the-badge&logo=docker&logoColor=white)
 
 </div>
 
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=safouankh&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+## Featured Projects
 
-## 🌌 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**MINISHELL**
-
-A featured build from this profile.
-
-`C` · `0 stars`
-
-<a href="https://github.com/safouankh/minishell-42"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
-
-</td>
-<td width="50%" valign="top">
-
-**Inception**
-
-A featured build from this profile.
-
-`Shell` · `0 stars`
-
-<a href="https://github.com/safouankh/Inception"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**CPP09**
-
-A featured build from this profile.
-
-`C++` · `0 stars`
-
-<a href="https://github.com/safouankh/CPP09"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
-
-</td>
-<td width="50%" valign="top">
-
-**WEB-SERV**
-
-A featured build from this profile.
-
-`C++` · `0 stars`
-
-<a href="https://github.com/safouankh/WEB-SERV"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
-
-</td>
-</tr>
-</table>
+| Project | Description | Language |
+| --- | --- | --- |
+| [minishell-42](https://github.com/safouankh/minishell-42) | A Unix shell implementation based on project requirements. | C |
+| [Inception](https://github.com/safouankh/Inception) | Containerized infrastructure built with Docker. | Shell |
+| [WEB-SERV](https://github.com/safouankh/WEB-SERV) | A web server implemented in C++. | C++ |
+| [CPP09](https://github.com/safouankh/CPP09) | Advanced C++ exercises and STL containers. | C++ |
 
 <details>
-<summary><b>More work samples</b> &nbsp;<i>(click to expand)</i></summary>
+<summary>More 42 work</summary>
 
-<br/>
-
-- **CPP04** — Featured work · <a href="https://github.com/safouankh/CPP04"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
-- **CPP03** — Featured work · <a href="https://github.com/safouankh/CPP03"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
-- **CPP02** — Featured work · <a href="https://github.com/safouankh/CPP02"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
-- **CPP01** — Featured work · <a href="https://github.com/safouankh/CPP01"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
+- [CPP04](https://github.com/safouankh/CPP04)
+- [CPP03](https://github.com/safouankh/CPP03)
+- [CPP02](https://github.com/safouankh/CPP02)
+- [CPP01](https://github.com/safouankh/CPP01)
+- [LIBFT](https://github.com/safouankh/LIBFT)
+- [FT_PRINTF](https://github.com/safouankh/FT_PRINTF)
 
 </details>
 
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=safouankh&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
-
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
 
-<img src="https://www.gitskins.com/api/section/stats?username=safouankh&theme=neon&v=neon-circuit-stats-1" width="100%" alt="GitHub stats" />
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=safouankh&show_icons=true&theme=tokyonight&hide_border=true)
 
-<br/>
-
-<img src="https://www.gitskins.com/api/section/heatmap?username=safouankh&theme=neon&style=aura" width="100%" alt="Contribution activity" />
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=safouankh&layout=compact&theme=tokyonight&hide_border=true)
 
 </div>
 
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=safouankh&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+## Contact
 
-## 🏆 Beyond the Code
+Open to useful products, technical discussions, and meaningful collaborations.
 
-* 🧠 **Profile signal:** 65 contributions in the last year
-* 🚀 **Builder energy:** 21 public repositories
-* ⭐ **Community signal:** 0 stars across featured work
-* 🗣️ **Open to:** interesting collaborations and useful products
-
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=safouankh&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
-
-<div align="center">
-
-## 🤝 Let's Build Something Meaningful
-
-I build useful software and enjoy turning ambitious ideas into working products.
-
-<a href="https://profile.intra.42.fr/users/sael-kha"><img src="https://img.shields.io/badge/Portfolio-7B5CFF?style=for-the-badge&amp;labelColor=0d1117" alt="Portfolio" /></a>
-
-<br/><br/>
-
-***⭐ From [sael-kha](https://github.com/safouankh) · built with code, AI & a little chaos 😈***
-
-</div>
+- GitHub: [@safouankh](https://github.com/safouankh)
+- 42: [sael-kha](https://profile.intra.42.fr/users/sael-kha)
