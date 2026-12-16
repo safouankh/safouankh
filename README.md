@@ -1,69 +1,68 @@
-<div align="center">
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=safouankh"><img src="https://www.gitskins.com/api/section/hero?username=safouankh&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F130808239%3Fu%3Dbf8bbc29cc675b3a64087fa46726051b75e36ebf%26v%3D4" alt="safouankh hero visual" /></a>
+</p>
 
-# sael-kha
+<p align="center"><b>sael-kha</b> · Product-minded developer<br/><sub>1337 MED student</sub></p>
 
-**Product-minded developer · 1337 MED student**
+<p align="center"><a href="https://github.com/safouankh">GitHub</a></p>
 
-Building from the open web with C, C++, Makefile, Shell, and Docker.
+<details open>
+<summary><b>📌 Top projects</b></summary>
+<br/>
 
-[![GitHub followers](https://img.shields.io/github/followers/safouankh?style=for-the-badge&logo=github&label=Followers&color=7B5CFF&labelColor=0d1117)](https://github.com/safouankh?tab=followers)
-[![42 profile](https://img.shields.io/badge/42_Profile-7B5CFF?style=for-the-badge&labelColor=0d1117)](https://profile.intra.42.fr/users/sael-kha)
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=safouankh&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F130808239%3Fu%3Dbf8bbc29cc675b3a64087fa46726051b75e36ebf%26v%3D4" alt="safouankh projects visual" />
+</p>
 
-</div>
-
-## About
-
-- Studying computer science at 1337 MED.
-- Working primarily with C and C++ through systems and networking projects.
-- Interested in building useful products and learning from ambitious software challenges.
-- Open to meaningful collaborations.
-
-## Tech Stack
-
-<div align="center">
-
-![C](https://img.shields.io/badge/C-555555?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-f34b7d?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Makefile](https://img.shields.io/badge/Makefile-427819?style=for-the-badge&logo=cmake&logoColor=white)
-![Shell](https://img.shields.io/badge/Shell-89e051?style=for-the-badge&logo=gnu-bash&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-384d54?style=for-the-badge&logo=docker&logoColor=white)
-
-</div>
-
-## Featured Projects
-
-| Project | Description | Language |
-| --- | --- | --- |
-| [minishell-42](https://github.com/safouankh/minishell-42) | A Unix shell implementation based on project requirements. | C |
-| [Inception](https://github.com/safouankh/Inception) | Containerized infrastructure built with Docker. | Shell |
-| [WEB-SERV](https://github.com/safouankh/WEB-SERV) | A web server implemented in C++. | C++ |
-| [CPP09](https://github.com/safouankh/CPP09) | Advanced C++ exercises and STL containers. | C++ |
-
-<details>
-<summary>More 42 work</summary>
-
-- [CPP04](https://github.com/safouankh/CPP04)
-- [CPP03](https://github.com/safouankh/CPP03)
-- [CPP02](https://github.com/safouankh/CPP02)
-- [CPP01](https://github.com/safouankh/CPP01)
-- [LIBFT](https://github.com/safouankh/LIBFT)
-- [FT_PRINTF](https://github.com/safouankh/FT_PRINTF)
+- [CPP09](https://github.com/safouankh/CPP09) · ★ 0
+- [Inception](https://github.com/safouankh/Inception) · ★ 0
+- [minishell-42](https://github.com/safouankh/minishell-42) · ★ 0
+- [WEB-SERV](https://github.com/safouankh/WEB-SERV) · ★ 0
+- [ft_transcendence](https://github.com/mbenchaib/ft_transcendence) · ★ 0
+- [Philosophers](https://github.com/safouankh/Philosophers) · ★ 0
 
 </details>
 
-## GitHub Stats
+<details>
+<summary><b>🧰 Stack</b></summary>
+<br/>
 
-<div align="center">
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=safouankh&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F130808239%3Fu%3Dbf8bbc29cc675b3a64087fa46726051b75e36ebf%26v%3D4" alt="safouankh stack visual" />
+</p>
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=safouankh&show_icons=true&theme=tokyonight&hide_border=true)
+</details>
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=safouankh&layout=compact&theme=tokyonight&hide_border=true)
+<details>
+<summary><b>📊 By the numbers</b></summary>
+<br/>
 
-</div>
+<b>21</b> public repositories, <b>0</b> stars, <b>70</b> contributions in the last year, a longest streak of <b>2</b> days and <b>5</b> followers.
 
-## Contact
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=safouankh&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F130808239%3Fu%3Dbf8bbc29cc675b3a64087fa46726051b75e36ebf%26v%3D4" alt="safouankh stats visual" />
+</p>
 
-Open to useful products, technical discussions, and meaningful collaborations.
+</details>
 
-- GitHub: [@safouankh](https://github.com/safouankh)
-- 42: [sael-kha](https://profile.intra.42.fr/users/sael-kha)
+<details>
+<summary><b>🟩 Activity</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=safouankh&theme=neon" alt="safouankh contribution activity" />
+</p>
+
+</details>
+
+<details>
+<summary><b>👋 Say hello</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=safouankh&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F130808239%3Fu%3Dbf8bbc29cc675b3a64087fa46726051b75e36ebf%26v%3D4" alt="safouankh social visual" />
+</p>
+
+</details>
+
+<p align="center"><sub>sael-kha · Everything hub generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=safouankh">GitSkins</a></sub></p>
